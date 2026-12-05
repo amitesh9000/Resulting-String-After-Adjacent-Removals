@@ -1,0 +1,1 @@
+# Resulting-String-After-Adjacent-Removals
